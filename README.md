@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/nithilashri/Leet/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/nithilashri/Leet/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/nithilashri/Leet/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/nithilashri/Leet/tree/master/0189-rotate-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nithilashri/Leet/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/nithilashri/Leet/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/nithilashri/Leet/tree/master/0485-max-consecutive-ones) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/nithilashri/Leet/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/nithilashri/Leet/tree/master/0031-next-permutation) |
+| [0189-rotate-array](https://github.com/nithilashri/Leet/tree/master/0189-rotate-array) |
 | [0876-middle-of-the-linked-list](https://github.com/nithilashri/Leet/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/nithilashri/Leet/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/nithilashri/Leet/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/nithilashri/Leet/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
