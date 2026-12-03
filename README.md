@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/nithilashri/Leet/tree/master/0001-two-sum) |
 | [0018-4sum](https://github.com/nithilashri/Leet/tree/master/0018-4sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/nithilashri/Leet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/nithilashri/Leet/tree/master/0031-next-permutation) |
 | [0056-merge-intervals](https://github.com/nithilashri/Leet/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/nithilashri/Leet/tree/master/0073-set-matrix-zeroes) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/nithilashri/Leet/tree/master/0018-4sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/nithilashri/Leet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/nithilashri/Leet/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/nithilashri/Leet/tree/master/0189-rotate-array) |
 | [0876-middle-of-the-linked-list](https://github.com/nithilashri/Leet/tree/master/0876-middle-of-the-linked-list) |
