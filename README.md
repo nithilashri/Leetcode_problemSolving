@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/nithilashri/Leet/tree/master/0189-rotate-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nithilashri/Leet/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/nithilashri/Leet/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/nithilashri/Leet/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/nithilashri/Leet/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/nithilashri/Leet/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/nithilashri/Leet/tree/master/0704-binary-search) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/nithilashri/Leet/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/nithilashri/Leet/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/nithilashri/Leet/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/nithilashri/Leet/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/nithilashri/Leet/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/nithilashri/Leet/tree/master/0904-fruit-into-baskets) |
 ## Simulation
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nithilashri/Leet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/nithilashri/Leet/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/nithilashri/Leet/tree/master/0189-rotate-array) |
+| [0349-intersection-of-two-arrays](https://github.com/nithilashri/Leet/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/nithilashri/Leet/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
@@ -58,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/nithilashri/Leet/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/nithilashri/Leet/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/nithilashri/Leet/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/nithilashri/Leet/tree/master/0349-intersection-of-two-arrays) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -74,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/nithilashri/Leet/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nithilashri/Leet/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/nithilashri/Leet/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/nithilashri/Leet/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/nithilashri/Leet/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/nithilashri/Leet/tree/master/1004-max-consecutive-ones-iii) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/nithilashri/Leet/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
