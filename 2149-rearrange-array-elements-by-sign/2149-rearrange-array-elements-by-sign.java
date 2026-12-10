@@ -1,30 +1,21 @@
-import java.util.*;
-
 class Solution {
     public int[] rearrangeArray(int[] nums) {
 
-        ArrayList<Integer> positive = new ArrayList<>();
-        ArrayList<Integer> negative = new ArrayList<>();
+        int n = nums.length;
+        int[] result = new int[n];
 
-        int[] result = new int[nums.length];
+        int pos = 0;
+        int neg = 1;
 
-        for(int i = 0; i < nums.length; i++) {
+        for(int i = 0; i < n; i++) {
+
             if(nums[i] > 0) {
-                positive.add(nums[i]);
-            } else {
-                negative.add(nums[i]);
+                result[pos] = nums[i];
+                pos += 2;
             }
-        }
-
-        int p = 0;
-        int q = 0;
-
-        for(int i = 0; i < nums.length; i++) {
-
-            if(i % 2 == 0) {
-                result[i] = positive.get(p++);
-            } else {
-                result[i] = negative.get(q++);
+            else {
+                result[neg] = nums[i];
+                neg += 2;
             }
         }
 
