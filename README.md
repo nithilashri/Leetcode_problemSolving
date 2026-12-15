@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/nithilashri/Leet/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nithilashri/Leet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/nithilashri/Leet/tree/master/0031-next-permutation) |
+| [0054-spiral-matrix](https://github.com/nithilashri/Leet/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/nithilashri/Leet/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/nithilashri/Leet/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/nithilashri/Leet/tree/master/0074-search-a-2d-matrix) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/nithilashri/Leet/tree/master/0054-spiral-matrix) |
 | [1929-concatenation-of-array](https://github.com/nithilashri/Leet/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nithilashri/Leet/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/nithilashri/Leet/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/nithilashri/Leet/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/nithilashri/Leet/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nithilashri/Leet/tree/master/0240-search-a-2d-matrix-ii) |
